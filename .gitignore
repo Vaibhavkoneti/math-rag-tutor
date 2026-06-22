@@ -27,3 +27,6 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+
+# Personal dissertation document - not for the public repo
+*.pdf
