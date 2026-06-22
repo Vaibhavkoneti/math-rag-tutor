@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+torch
+sentence-transformers
+transformers
+accelerate
+bitsandbytes
+faiss-cpu
+sympy
+nltk
+wordcloud
+rouge-score
+bert-score
+gradio

@@ -1,0 +1,29 @@
+# Large/raw data - not committed, see README for how to obtain
+archive/legacy_assistments_approach/Dataset/*.csv
+data/raw/
+data/cleaned/
+data/processed/
+data/embeddings/
+
+# Trained model weights / checkpoints
+models/
+*.bin
+*.pkl
+*.pt
+*.npy
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scratch extraction folder used while consolidating notebooks
+.extracted/
+
+# OS
+.DS_Store
+Thumbs.db
